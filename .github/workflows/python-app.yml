@@ -42,6 +42,7 @@ jobs:
         run: |
           uv run pytest -W error::DeprecationWarning -W error::PendingDeprecationWarning
       - name: Sphinx documentation build
+        if: ${{ matrix.python-version != '3.12' }}
         run: |
           make docs
       - name: Build and smoke-test distributions
