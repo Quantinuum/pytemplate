@@ -28,6 +28,8 @@ The project includes Docker with a `Dockerfile` in the repository root.
 The project includes `ty` for static type checking, `typos` for spell checking, `ruff` for linting and formatting, and `prek` for repository checks before commits and in CI. Tool configuration lives in `pyproject.toml` and `.pre-commit-config.yaml`.
 
 The project includes Sphinx documentation in `docs`.
+Building the documentation requires Python 3.13 or newer. If the project is
+pinned to Python 3.12, run `UV_PYTHON=3.13 make docs` instead.
 
 The project includes GitHub Actions CI in `.github/workflows/python-app.yml`.
 

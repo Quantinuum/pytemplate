@@ -27,7 +27,9 @@ dev = [
   { include-group = "lint" },
   { include-group = "test" },
 ]
-docs = ["sphinx~=9.1.1"]
+docs = [
+    "sphinx~=9.2.0 ; python_full_version >= '3.13'",
+]
 lint = ["prek~=0.5", "ruff~=0.17", "ty~=1.0"]
 test = ["pytest~=9.2.0", "pytest-cov~=7.1.0"]
 
