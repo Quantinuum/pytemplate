@@ -1,5 +1,5 @@
 [build-system]
-requires = ["uv_build>=0.13.10,<0.14.0"]
+requires = ["uv_build>=0.14.0,<0.15.0"]
 build-backend = "uv_build"
 
 [project]
@@ -30,7 +30,7 @@ dev = [
 docs = [
     "sphinx~=9.2.0 ; python_full_version >= '3.13'",
 ]
-lint = ["prek~=0.5", "ruff~=0.17", "ty~=1.0"]
+lint = ["prek~=0.6", "ruff~=0.17", "ty~=1.5"]
 test = ["pytest~=9.2.0", "pytest-cov~=7.1.0"]
 
 [tool.uv]
